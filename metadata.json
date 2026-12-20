@@ -1,0 +1,6 @@
+{
+  "name": "CA Office 360",
+  "description": "Enterprise CA & Accounting Management System for Indian accounting firms with double-entry bookkeeping, GST, Income Tax, TDS/TCS, Audit, Payroll, Billing, Client Portal, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
